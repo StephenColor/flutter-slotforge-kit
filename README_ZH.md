@@ -10,7 +10,7 @@
 
 本仓库是公开展示页；源码为商业包，在
 [Gumroad 出售 — $2.90](https://stephencolor.gumroad.com/l/flutter-slotforge-kit)，
-也可在 [Codester](https://www.codester.com/StephenColor) 购买。仓库内不含任何 `.dart` 源码。
+也可在 [Codester](https://www.codester.com/items/78179/slotforge-flutter-booking-slots-and-agenda) 购买。仓库内不含任何 `.dart` 源码。
 
 ---
 
@@ -54,7 +54,7 @@
 ## 在哪里购买
 
 - [Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-slotforge-kit)：即时下载，30 天退款
-- [Codester](https://www.codester.com/StephenColor)：Regular 或 Extended 授权
+- [Codester](https://www.codester.com/items/78179/slotforge-flutter-booking-slots-and-agenda)：Regular 或 Extended 授权
 
 下载包内含 `lib/`、`test/`、截图与中英 README。不含 `android/`、`ios/` 目录：先用你的包名 `flutter create`，再把 `lib/` 与 `pubspec.yaml` 覆盖进去，步骤见 README。
 

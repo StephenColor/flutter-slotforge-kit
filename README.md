@@ -10,7 +10,7 @@
 
 This repository is the public showcase. The source code is a commercial package, sold on
 [Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-slotforge-kit) and
-[Codester](https://www.codester.com/StephenColor). No `.dart` files live here.
+[Codester](https://www.codester.com/items/78179/slotforge-flutter-booking-slots-and-agenda). No `.dart` files live here.
 
 ---
 
@@ -73,7 +73,7 @@ an appointment.
 ## Where to get it
 
 - [Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-slotforge-kit) — instant download, 30-day refund
-- [Codester](https://www.codester.com/StephenColor) — Regular or Extended licence
+- [Codester](https://www.codester.com/items/78179/slotforge-flutter-booking-slots-and-agenda) — Regular or Extended licence
 
 The download contains `lib/`, `test/`, screenshots and both READMEs. There is no `android/` or
 `ios/` folder: run `flutter create` for your package name, then copy `lib/` and `pubspec.yaml` over
