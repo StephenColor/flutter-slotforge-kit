@@ -2,6 +2,10 @@
 
 # SlotForge Kit for Flutter
 
+> ### 🎮 [Try the interactive live demo →](https://stephencolor.github.io/flutter-ai-starter-kit/)
+>
+> A clickable HTML demo of the kits in this series — streamed markdown chat, a full voice turn and a kanban board — and all ten kits in one place. No install, no signup.
+
 **A booking flow that cannot double-book, with slots that survive the clock change: a wall-clock slot engine, day and week agendas, and a hold → confirm flow — zero third-party dependencies.**
 
 <p align="center">

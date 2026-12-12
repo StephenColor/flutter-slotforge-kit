@@ -2,6 +2,10 @@
 
 # SlotForge Kit for Flutter（预约时段 · 日程 · 时区引擎）
 
+> ### 🎮 [在线交互试玩 →](https://stephencolor.github.io/flutter-ai-starter-kit/)
+>
+> 这一系列套件的可点击 HTML 演示：流式 Markdown 对话、一次完整语音回合、一块看板，十款套件一页看完。不用安装、不用注册。
+
 **不会重复预订的预约流程，和穿越时钟切换依然准确的时间段：墙钟时段引擎、日／周日程视图，以及「占位 → 确认」流程，零第三方依赖。**
 
 <p align="center">
