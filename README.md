@@ -13,7 +13,7 @@
 </p>
 
 This repository is the public showcase. The source code is a commercial package, sold on
-[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-slotforge-kit) and
+[Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-slotforge-kit) and
 [Codester](https://www.codester.com/items/78179/slotforge-flutter-booking-slots-and-agenda). No `.dart` files live here.
 
 ---
@@ -76,7 +76,7 @@ an appointment.
 
 ## Where to get it
 
-- [Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-slotforge-kit) — instant download, 30-day refund
+- [Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-slotforge-kit) — instant download, 30-day refund
 - [Codester](https://www.codester.com/items/78179/slotforge-flutter-booking-slots-and-agenda) — Regular or Extended licence
 
 The download contains `lib/`, `test/`, screenshots and both READMEs. There is no `android/` or
@@ -93,7 +93,7 @@ resell or publish the source itself. Full terms in [`LICENSE-COMMERCIAL.md`](LIC
 ## The Flutter Production Suite
 
 Ten zero-dependency Flutter kits, 1,676 tests between them. This one is part of the series — the
-[10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $29.00 bought one at a time.
+[10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $19.00 bought one at a time.
 
 <p align="center">
   <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">
