@@ -50,7 +50,7 @@
 
 ## 质量
 
-- `flutter analyze` 0 issue，**271 项测试**
+- `flutter analyze` 0 issue，**275 项测试**
 - 280–430 dp 宽度 × 1.0×／2.0×／3.0× 字号，浅色／深色／RTL
 - 交付的 ZIP 在干净目录里复测通过
 - Flutter 3.35+（在 3.50.0 验证），Dart 3.9+，零第三方依赖
@@ -70,7 +70,7 @@
 
 ## Flutter Production Suite 全家桶
 
-十款零依赖 Flutter 套件，合计 1,677 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
+十款零依赖 Flutter 套件，合计 1,699 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
 
 <p align="center">
   <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">

@@ -69,7 +69,7 @@ an appointment.
 
 ## Quality
 
-- `flutter analyze` clean, **271 tests**
+- `flutter analyze` clean, **275 tests**
 - 280–430 dp widths at 1.0×, 2.0× and 3.0× text, light and dark, RTL
 - The shipped ZIP is re-tested from a clean directory before release
 - Flutter 3.35+ (verified on 3.50.0), Dart 3.9+, zero third-party packages
@@ -92,7 +92,7 @@ resell or publish the source itself. Full terms in [`LICENSE-COMMERCIAL.md`](LIC
 
 ## The Flutter Production Suite
 
-Ten zero-dependency Flutter kits, 1,677 tests between them. This one is part of the series — the
+Ten zero-dependency Flutter kits, 1,699 tests between them. This one is part of the series — the
 [10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $19.00 bought one at a time.
 
 <p align="center">
